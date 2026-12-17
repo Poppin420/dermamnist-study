@@ -1,0 +1,7 @@
+dataset,split,n,akiec,bcc,bkl,df,mel,nv,vasc
+original,train,7007,228,359,769,80,779,4693,99
+original,val,1003,33,52,110,12,111,671,14
+original,test,2005,66,103,220,23,223,1341,29
+corrected,train,8215,273,448,944,102,1021,5309,118
+corrected,val,573,19,22,50,5,22,448,7
+corrected,test,1227,35,44,105,8,70,948,17
